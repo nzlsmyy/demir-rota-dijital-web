@@ -30,7 +30,8 @@ Bu proje, Web Tasarımı dersi kapsamında HTML5, CSS3, JavaScript ve PHP teknol
 
 ### Masaüstü Görünümü
 
-<img width="393" height="819" alt="figma desktop ekran görüntüsü" src="https://github.com/user-attachments/assets/4910ec35-9526-4e65-abf6-8cd6efb12cb3" />
+<img width="392" height="502" alt="figma desktop ekran görüntüsü" src="https://github.com/user-attachments/assets/92463b86-8a22-4007-a287-a25cd9a8c68e" />
+
 
 
 ### Mobil Görünümü
