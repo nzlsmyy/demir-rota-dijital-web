@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demir &amp; Rota Dijital | Web Tasarım ve Geliştirme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="ust-alan">
+    <nav class="menu-cubugu" aria-label="Ana Gezinme Menüsü">
+      <a href="#ana-alan" class="marka-adi">Demir &amp; Rota Dijital</a>
+      <button type="button" class="mobil-buton" id="mobilButon" aria-label="Menüyü Aç veya Kapat">☰</button>
+      <ul class="menu-listesi" id="menuListesi">
+        <li><a href="#ana-alan">Ana Sayfa</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#hakkimizda-sss">Hakkımızda &amp; SSS</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+      <button type="button" class="tema-butonu" id="temaButonu">Karanlık Mod</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Karşılama Alanı (Hero) -->
+    <section id="ana-alan" class="karsilama-alani">
+      <div class="kapsayici karsilama-duzeni">
+        <div class="karsilama-metin">
+          <h1>İşletmeler İçin Sade ve Etkili Web Siteleri</h1>
+          <p>
+            Demir &amp; Rota Dijital olarak markanızı internette anlaşılır, hızlı ve mobil uyumlu bir arayüzle temsil ediyoruz.
+          </p>
+          <a href="#iletisim" class="ana-buton">Hemen Teklif Al</a>
+        </div>
+        <figure class="karsilama-gorsel">
+         <img src="img/hero.jpg.jpg" alt="Masaüstünde web arayüzü tasarlanan dizüstü bilgisayar" />
+          <figcaption>Kullanıcı odaklı tasarım ve temiz kod yapısı</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Hizmetler Kartları (En az 3 kartlı Grid) -->
+    <section id="hizmetler" class="bolum">
+      <div class="kapsayici">
+        <div class="bolum-basligi">
+          <h2>Hizmetlerimiz</h2>
+          <p>İhtiyacınıza göre şekillenen temel web çözümlerimiz.</p>
+        </div>
+        <div class="kart-izgarasi">
+          <article class="hizmet-karti">
+         <img src="img/kart1.jpg.jpg" alt="Arayüz tasarımı">
+            <h3>Arayüz ve Wireframe Tasarımı</h3>
+            <p>Kodlamaya geçmeden önce sayfa yerleşimini, renkleri ve okunabilirliği netleştiriyoruz.</p>
+          </article>
+          <article class="hizmet-karti">
+             <img src="img/kart2.jpg.jpg" alt="Web kodlama">
+            <h3>Semantik Web Kodlama</h3>
+            <p>Arama motorlarına ve ekran okuyuculara uygun, düzenli ve bakımı kolay sayfa yapısı kuruyoruz.</p>
+          </article>
+          <article class="hizmet-karti">
+          <img src="img/kart3.jpg.jpg" alt="Mobil uyumlu tasarım">
+            <h3>Mobil Uyumlu Görünüm</h3>
+            <p>Telefon, tablet ve geniş ekranlarda taşma veya bozulma olmadan çalışan sayfa düzeni sağlıyoruz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Hakkımızda ve Sıkça Sorulan Sorular (SSS) -->
+    <section id="hakkimizda-sss" class="bolum alternatif-zemin">
+      <div class="kapsayici">
+        <div class="bolum-basligi">
+          <h2>Hakkımızda ve Sıkça Sorulan Sorular</h2>
+          <p class="hakkimizda-metni">
+            Küçük işletmelerin ve girişimlerin karmaşık menüler ya da ağır sayfalar olmadan müşterilerine ulaşabilmesi için çalışıyoruz. Her projeyi baştan sona özgün içerik ve planlı bir akışla hazırlıyoruz.
+          </p>
+        </div>
+
+        <div class="sss-kutusu">
+          <div class="sss-oge">
+            <button type="button" class="sss-soru">Web sitesi hazırlama süreci nasıl işliyor?</button>
+            <div class="sss-cevap">
+              <p>Önce ihtiyaçlarınızı dinliyor, ardından taslak ekranları oluşturup onayınızla kodlama ve yayın aşamasına geçiyoruz.</p>
+            </div>
+          </div>
+          <div class="sss-oge">
+            <button type="button" class="sss-soru">Site telefondan girildiğinde düzgün görünüyor mu?</button>
+            <div class="sss-cevap">
+              <p>Evet, tüm bölümler telefon, tablet ve masaüstü ekran genişliklerine uyumlu olacak şekilde ayarlanır.</p>
+            </div>
+          </div>
+          <div class="sss-oge">
+            <button type="button" class="sss-soru">İletişim formundan gönderilen mesajlar nereye ulaşıyor?</button>
+            <div class="sss-cevap">
+              <p>Form doğrulamasından geçen mesajlar sunucu tarafında işlenerek kayıt altına alınır ve size özet ekranı gösterilir.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. İletişim / Teklif Formu -->
+    <section id="iletisim" class="bolum">
+      <div class="kapsayici dar-kapsayici">
+        <div class="bolum-basligi">
+          <h2>İletişim ve Teklif Formu</h2>
+          <p>Proje fikrinizi veya sorularınızı bırakın, size dönüş yapalım.</p>
+        </div>
+
+        <div id="formHatalari" class="hata-kutusu" aria-live="polite"></div>
+
+        <form id="teklifFormu" action="islem.php" method="POST" novalidate>
+          <div class="form-alani">
+            <label for="adSoyad">Ad Soyad</label>
+            <input type="text" id="adSoyad" name="ad_soyad" placeholder="Örn: Ayşe Yılmaz" />
+          </div>
+
+          <div class="form-alani">
+            <label for="eposta">E-posta Adresi</label>
+            <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" />
+          </div>
+
+          <div class="form-alani">
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" name="mesaj" rows="4" placeholder="Ne tür bir site veya destek istediğinizi yazın..."></textarea>
+          </div>
+
+          <button type="submit" class="ana-buton">Formu Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Alt Bilgi (Footer) -->
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-duzeni">
+      <p>© 2026 Demir &amp; Rota Dijital. Tüm hakları saklıdır.</p>
+      <address class="iletisim-adresi">
+        Konak, İzmir<br />
+        <a href="mailto:bilgi@demirrotadijital.example">bilgi@demirrotadijital.example</a>
+      </address>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

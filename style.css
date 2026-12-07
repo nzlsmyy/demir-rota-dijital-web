@@ -1,0 +1,378 @@
+:root {
+  --ana-renk: #1d4ed8;
+  --ikincil-renk: #0d9488;
+  --zemin: #f8fafc;
+  --ikincil-zemin: #ffffff;
+  --metin: #0f172a;
+  --ikincil-metin: #475569;
+  --kenarlik: #cbd5e1;
+}
+
+body.karanlik-tema {
+  --ana-renk: #3b82f6;
+  --ikincil-renk: #2dd4bf;
+  --zemin: #0b1120;
+  --ikincil-zemin: #1e293b;
+  --metin: #f1f5f9;
+  --ikincil-metin: #cbd5e1;
+  --kenarlik: #334155;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--zemin);
+  color: var(--metin);
+  line-height: 1.6;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.kapsayici {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.dar-kapsayici {
+  max-width: 680px;
+}
+
+.ust-alan {
+  background-color: var(--ikincil-zemin);
+  border-bottom: 1px solid var(--kenarlik);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.menu-cubugu {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.marka-adi {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ana-renk);
+  text-decoration: none;
+}
+
+.menu-listesi {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-listesi a {
+  text-decoration: none;
+  color: var(--metin);
+  font-weight: 600;
+}
+
+.menu-listesi a:hover {
+  color: var(--ana-renk);
+}
+
+.mobil-buton,
+.tema-butonu,
+.ana-buton {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mobil-buton {
+  display: none;
+  background-color: var(--ikincil-zemin);
+  color: var(--metin);
+  border: 1px solid var(--kenarlik);
+}
+
+.tema-butonu {
+  background-color: var(--ikincil-renk);
+  color: #ffffff;
+}
+
+.ana-buton {
+  display: inline-block;
+  background-color: var(--ana-renk);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.ana-buton:hover {
+  opacity: 0.92;
+}
+
+.karsilama-alani {
+  padding: 64px 0;
+}
+
+.karsilama-duzeni {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.karsilama-metin h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.karsilama-metin p {
+  color: var(--ikincil-metin);
+  margin: 0 0 24px;
+}
+
+.karsilama-gorsel {
+  margin: 0;
+}
+
+.karsilama-gorsel img {
+  border-radius: 14px;
+  border: 1px solid var(--kenarlik);
+}
+
+.karsilama-gorsel figcaption {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  color: var(--ikincil-metin);
+}
+
+.bolum {
+  padding: 64px 0;
+}
+
+.alternatif-zemin {
+  background-color: var(--ikincil-zemin);
+  border-top: 1px solid var(--kenarlik);
+  border-bottom: 1px solid var(--kenarlik);
+}
+
+.bolum-basligi h2 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+}
+
+.bolum-basligi p {
+  margin: 0;
+  color: var(--ikincil-metin);
+}
+
+.hakkimizda-metni {
+  margin-top: 10px !important;
+  max-width: 780px;
+}
+
+.kart-izgarasi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.hizmet-karti {
+  background-color: var(--ikincil-zemin);
+  border: 1px solid var(--kenarlik);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.hizmet-karti img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.hizmet-karti h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.hizmet-karti p {
+  margin: 0;
+  color: var(--ikincil-metin);
+}
+
+.sss-kutusu {
+  margin-top: 28px;
+  display: grid;
+  gap: 12px;
+}
+
+.sss-oge {
+  border: 1px solid var(--kenarlik);
+  border-radius: 10px;
+  background-color: var(--zemin);
+  overflow: hidden;
+}
+
+.sss-soru {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: var(--metin);
+  border: none;
+  padding: 16px 18px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sss-cevap {
+  display: none;
+  padding: 0 18px 16px;
+  color: var(--ikincil-metin);
+}
+
+.sss-cevap p {
+  margin: 0;
+}
+
+.sss-oge.acik .sss-cevap {
+  display: block;
+}
+
+.hata-kutusu {
+  margin: 20px 0;
+  border-radius: 10px;
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+.hata-kutusu:empty {
+  display: none;
+}
+
+.hata-kutusu ul {
+  margin: 0;
+  padding: 14px 14px 14px 32px;
+}
+
+.hata-kutusu li {
+  margin-bottom: 4px;
+}
+
+.form-alani {
+  margin-top: 18px;
+}
+
+.form-alani label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-alani input,
+.form-alani textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--kenarlik);
+  background-color: var(--ikincil-zemin);
+  color: var(--metin);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-alani input:focus,
+.form-alani textarea:focus {
+  outline: 2px solid var(--ana-renk);
+  outline-offset: 1px;
+}
+
+#teklifFormu .ana-buton {
+  margin-top: 20px;
+}
+
+.alt-bilgi {
+  background-color: var(--ikincil-zemin);
+  border-top: 1px solid var(--kenarlik);
+  padding: 32px 0;
+}
+
+.alt-bilgi-duzeni {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.alt-bilgi p {
+  margin: 0;
+  color: var(--ikincil-metin);
+}
+
+.iletisim-adresi {
+  font-style: normal;
+  color: var(--ikincil-metin);
+}
+
+.iletisim-adresi a {
+  color: var(--ana-renk);
+  text-decoration: none;
+}
+
+@media (max-width: 960px) {
+  .kart-izgarasi {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .mobil-buton {
+    display: inline-block;
+  }
+
+  .menu-listesi {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 0 14px;
+  }
+
+  .menu-listesi.acik {
+    display: flex;
+  }
+
+  .karsilama-duzeni,
+  .kart-izgarasi {
+    grid-template-columns: 1fr;
+  }
+}
